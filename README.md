@@ -8,11 +8,13 @@ Originally from Hunza, Gilgit-Baltistan, Pakistan, now based in Annecy, France. 
 
 🔎 **Open to PhD and industry roles in mechanics and mechatronics**, in France and across Europe, and open to relocation.
 
+👉 **Recruiters:** [summary for industry](https://samsaamalibaig.com/en/#for-recruiters) · **PhD supervisors:** [research summary and statement](https://samsaamalibaig.com/en/#for-phd)
+
 ---
 
 ## 🆕 Recent
 
-- 🎓 **Graduated (Class of 2026):** MSc Advanced Mechatronics (Complex Systems Engineering), Polytech Annecy-Chambéry, Université Savoie Mont Blanc, average 15.34 / 20. [Read more](https://samsaamalibaig.com/en/#activities)
+- 🎓 **Graduated (Class of 2026):** MSc Advanced Mechatronics (Complex Systems Engineering), Polytech Annecy-Chambéry, Université Savoie Mont Blanc, average 15.34 / 20. [Recent activities](https://samsaamalibaig.com/en/#activities)
 - ⚡ **European Youth Energy Forum 2026, Nice:** co-wrote the Youth Proposal Explainability Toolkit with Team 13. [Project](https://samsaamalibaig.com/en/#ypet)
 - 🏆 **Three minute internship presentation award (June 2026):** DRIVE research unit and SCI-NUM, Université Bourgogne Europe. [Details](https://samsaamalibaig.com/en/research/pinn-observer/#award)
 - 🕊️ **Trophée Paix 2026, Jeunes Ambassadeurs Auvergne-Rhône-Alpes:** low cost flash flood early warning system inspired by the Hunza Valley. [Project page](https://samsaamalibaig.com/en/projects/flash-flood-early-warning/)
