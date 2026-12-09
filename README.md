@@ -6,7 +6,7 @@
 
 Originally from Hunza, Gilgit-Baltistan, Pakistan, now based in Annecy, France. I work where mechanics meets embedded systems: nonlinear observers, physics-informed neural networks, safety critical control and autonomous robots.
 
-🔎 **Open to PhD and industry roles in mechanics and mechatronics**, in France and across Europe, and open to relocation.
+🔎 **Open to work and to PhD positions in mechanics and mechatronics**, in France and across Europe, and open to relocation.
 
 👉 **Recruiters:** [summary for industry](https://samsaamalibaig.com/en/#for-recruiters) · **PhD supervisors:** [research summary and statement](https://samsaamalibaig.com/en/#for-phd)
 
