@@ -92,7 +92,7 @@ Energy and carbon indicators for 100+ Aga Khan Schools across Africa, Asia and t
 🆔 **ORCID:** [0009-0009-6294-5206](https://orcid.org/0009-0009-6294-5206)
 🔬 **ResearchGate:** [Samsaam-Baig-2](https://www.researchgate.net/profile/Samsaam-Baig-2)
 📧 **Email:** alisamsam72@gmail.com
-🚴 **Strava:** [@178036679](https://strava.com/athletes/178036679)
+🚴 **Strava:** [samsaamali_baig](https://www.strava.com/athletes/samsaamali_baig)
 
 ---
 
